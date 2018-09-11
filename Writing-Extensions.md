@@ -92,7 +92,7 @@ publishers:
 
 ### What's API and what's not?
 
-ToughDay2 provides a set of API classes which are located in the `com.adobe.qe.toughday.api` package of the `com.adobe.qe:toughday2-api` jar. Toughday2 developers will strive to keep these API classes backwards compatible moving forward. Any other classes (usually located in packages marked as `*.internal.*`, but not necessarily) are subject to change without prior notice.
+ToughDay2 provides a set of API classes which are located in the `com.adobe.qe.toughday.api` package of the `com.adobe.qe:toughday2-api` jar. Toughday2 developers will strive to keep these API classes backwards compatible moving forward, but until the `1.0.0` version is released this is not guaranteed. Any other classes (usually located in packages marked as `*.internal.*`, but not necessarily) are subject to change without prior notice.
 
 Moving forward, most likely more internal classes will move to the API package to allow more OOTB functionality or to provide more extension points.
 
